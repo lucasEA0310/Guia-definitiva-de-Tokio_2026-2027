@@ -1,0 +1,1300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261201172405612406</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261201172405Z9J47I</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Tokio</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Japón</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796718885309</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>4e1bdf77-bfb7-45f5-90c8-50c0af6903bc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>4e1bdf77-bfb7-45f5-90c8-50c0af6903bc</odePageId>
+      <odeBlockId>block-mx4w17vj-1uj7jw725</odeBlockId>
+      <blockName>Introducción de Tokio</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>4e1bdf77-bfb7-45f5-90c8-50c0af6903bc</odePageId>
+          <odeBlockId>block-mx4w17vj-1uj7jw725</odeBlockId>
+          <odeIdeviceId>idevice-1796141096473-o94jqb3ap</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Seguro has oído hablar de Japón, de su historia y de su famosa capital llamada Tokio. Pues en este documento justamente nos vamos a centrar en Tokio. Específicamente en que ver si lo visitas; su cultura, gastronomía lugares y monumentos conocidos... etc.</p>
+<p><img class="HsbbGb" alt="Resumen sobre Tokio / Portal Oficial de Turismo de Tokyo GO TOKYO" id="dimg_kvAOa6eqOsqC9u8PkPetsQQ_41" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzqJVWMxtZhE_ZG9s9iKG4rLAFitXYWle42kUI-v5c7A&amp;s=10" data-csiid="kvAOa6eqOsqC9u8PkPetsQQ_14" data-atf="1" width="326" height="219" /> <img class="HsbbGb" alt="Por qué Tokio es la ciudad más deseada de la nueva normalidad" id="dimg_kvAOa6eqOsqC9u8PkPetsQQ_87" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyuSLWbZ3sdsuRP8UNDC08B6A4j0LzZ6sriNTpZEasuA&amp;s=10" data-csiid="kvAOa6eqOsqC9u8PkPetsQQ_16" data-atf="1" width="312" height="209" /> <img class="HsbbGb" alt="Qué ver en Tokio - Rutas Japón" id="dimg_kvAOa6eqOsqC9u8PkPetsQQ_97" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp_bN71jjmfswcrTMqVG691QUoiZdAqWWVKcInFE8_Wg&amp;s=10" data-csiid="kvAOa6eqOsqC9u8PkPetsQQ_26" data-atf="1" width="297" height="198" /> </p>
+<p><iframe width="560" height="314" src="https://www.youtube.com/embed/O2yMv1JDYRU?si=Dd7dmvuHTYfQtMbh" allowfullscreen="allowfullscreen"></iframe></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796141096473-o94jqb3ap","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Seguro has oído hablar de Japón, de su historia y de su famosa capital llamada Tokio. Pues en este documento justamente nos vamos a centrar en Tokio. Específicamente en que ver si lo visitas; su cultura, gastronomía lugares y monumentos conocidos... etc.</p>\n<p><img class=\"HsbbGb\" alt=\"Resumen sobre Tokio / Portal Oficial de Turismo de Tokyo GO TOKYO\" id=\"dimg_kvAOa6eqOsqC9u8PkPetsQQ_41\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzqJVWMxtZhE_ZG9s9iKG4rLAFitXYWle42kUI-v5c7A&amp;s=10\" data-csiid=\"kvAOa6eqOsqC9u8PkPetsQQ_14\" data-atf=\"1\" width=\"326\" height=\"219\" /> <img class=\"HsbbGb\" alt=\"Por qué Tokio es la ciudad más deseada de la nueva normalidad\" id=\"dimg_kvAOa6eqOsqC9u8PkPetsQQ_87\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyuSLWbZ3sdsuRP8UNDC08B6A4j0LzZ6sriNTpZEasuA&amp;s=10\" data-csiid=\"kvAOa6eqOsqC9u8PkPetsQQ_16\" data-atf=\"1\" width=\"312\" height=\"209\" /> <img class=\"HsbbGb\" alt=\"Qué ver en Tokio - Rutas Japón\" id=\"dimg_kvAOa6eqOsqC9u8PkPetsQQ_97\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp_bN71jjmfswcrTMqVG691QUoiZdAqWWVKcInFE8_Wg&amp;s=10\" data-csiid=\"kvAOa6eqOsqC9u8PkPetsQQ_26\" data-atf=\"1\" width=\"297\" height=\"198\" /> </p>\n<p><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/O2yMv1JDYRU?si=Dd7dmvuHTYfQtMbh\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx4wbm7s-3g1xecmt5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tamaño, ubicación y especialidad</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tamaño, ubicación y especialidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tamaño, ubicación y especialidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx4wbm7s-3g1xecmt5</odePageId>
+      <odeBlockId>block-mx4wkym6-hpssikqjy</odeBlockId>
+      <blockName>¿Qué es y porqué es tan especial?</blockName>
+      <iconName>asset://d379fa7e-d682-c406-aeb6-a6ff3a7a22ee.jpg</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx4wbm7s-3g1xecmt5</odePageId>
+          <odeBlockId>block-mx4wkym6-hpssikqjy</odeBlockId>
+          <odeIdeviceId>idevice-1796142017595-3apquiqk6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tokio es la capital de Japón y uno de los centros urbanos, económicos y culturales más importantes del mundo. Es una ciudad muy moderna, conocida por sus enormes rascacielos, sus luces, sus avances tecnológicos y sus famosos barrios. Sin embargo, también conserva templos antiguos, jardines tradicionales y costumbres japonesas. Esta mezcla de modernidad conservando la antigüedad en monumentos y tradiciones es lo que hace que esta ciudad sea tan especial.</p>
+<p><img class="HsbbGb" alt="El río de Japón que se viste de cerezos en flor" id="dimg_GfQOa4eWLsKH9u8PuIGUuQY_28" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhhbIrDxcT3NlGFSJkE5cPi_NtNer4MazJaOzTrKIJYw&amp;s=10" data-csiid="GfQOa4eWLsKH9u8PuIGUuQY_1" data-atf="1" width="302" height="201" /> <img class="HsbbGb" alt="El Tokio que atrapa a los modernos | Asia" id="dimg_OvQOa7e5KJyK9u8P-9u-eQ_109" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMQfHUJuvZFrQ50faY2TJ_J664E6BbQ2-tJspzhfZCJg&amp;s=10" data-csiid="OvQOa7e5KJyK9u8P-9u-eQ_15" data-atf="1" width="315" height="193" /> <img class="HsbbGb" alt="Japón moderno y espiritual Fin Tokio (2027) desde US$1,729" id="dimg_OvQOa7e5KJyK9u8P-9u-eQ_49" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRJk2voNkA6qwGy9ToUUuQqT1nke0PYSe21y3X3jSFg&amp;s=10" data-csiid="OvQOa7e5KJyK9u8P-9u-eQ_29" data-atf="1" width="379" height="304" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796142017595-3apquiqk6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tokio es la capital de Japón y uno de los centros urbanos, económicos y culturales más importantes del mundo. Es una ciudad muy moderna, conocida por sus enormes rascacielos, sus luces, sus avances tecnológicos y sus famosos barrios. Sin embargo, también conserva templos antiguos, jardines tradicionales y costumbres japonesas. Esta mezcla de modernidad conservando la antigüedad en monumentos y tradiciones es lo que hace que esta ciudad sea tan especial.</p>\n<p><img class=\"HsbbGb\" alt=\"El río de Japón que se viste de cerezos en flor\" id=\"dimg_GfQOa4eWLsKH9u8PuIGUuQY_28\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhhbIrDxcT3NlGFSJkE5cPi_NtNer4MazJaOzTrKIJYw&amp;s=10\" data-csiid=\"GfQOa4eWLsKH9u8PuIGUuQY_1\" data-atf=\"1\" width=\"302\" height=\"201\" /> <img class=\"HsbbGb\" alt=\"El Tokio que atrapa a los modernos | Asia\" id=\"dimg_OvQOa7e5KJyK9u8P-9u-eQ_109\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMQfHUJuvZFrQ50faY2TJ_J664E6BbQ2-tJspzhfZCJg&amp;s=10\" data-csiid=\"OvQOa7e5KJyK9u8P-9u-eQ_15\" data-atf=\"1\" width=\"315\" height=\"193\" /> <img class=\"HsbbGb\" alt=\"Japón moderno y espiritual Fin Tokio (2027) desde US$1,729\" id=\"dimg_OvQOa7e5KJyK9u8P-9u-eQ_49\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRJk2voNkA6qwGy9ToUUuQqT1nke0PYSe21y3X3jSFg&amp;s=10\" data-csiid=\"OvQOa7e5KJyK9u8P-9u-eQ_29\" data-atf=\"1\" width=\"379\" height=\"304\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx4wbm7s-3g1xecmt5</odePageId>
+      <odeBlockId>block-mx4wcfsk-zjyubad67</odeBlockId>
+      <blockName>Ubicación</blockName>
+      <iconName>mi-location_on</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx4wbm7s-3g1xecmt5</odePageId>
+          <odeBlockId>block-mx4wcfsk-zjyubad67</odeBlockId>
+          <odeIdeviceId>idevice-1796141619954-0mwpylua6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tokio se encuentra en la costa este de la isla de Honshu, la más grande del archipiélago japonés. Es la capital de Japón y está rodeada de una gran zona urbana que se extiende a lo largo de la bahía de Tokio.</p>
+<p><img class="HsbbGb" alt="Tokio - EcuRed" id="dimg_jvIOa52TH4Gp9u8P8vnImQs_53" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGP2uhuMam1yHgtyFBcKqFBirZT9fYdJMs15Z4fAtdlA&amp;s=10" data-csiid="jvIOa52TH4Gp9u8P8vnImQs_6" data-atf="1" width="307" height="349" /><img class="HsbbGb" alt="Qué ver en Tokio en 2 días: lugares imprescindibles" id="dimg_jvIOa52TH4Gp9u8P8vnImQs_427" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7VplzwKzYZof_6WpKVT8MZN6tlrFZcd1ebs3C1qED_w&amp;s=10" data-csiid="jvIOa52TH4Gp9u8P8vnImQs_69" data-atf="4" width="363" height="242" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796141619954-0mwpylua6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tokio se encuentra en la costa este de la isla de Honshu, la más grande del archipiélago japonés. Es la capital de Japón y está rodeada de una gran zona urbana que se extiende a lo largo de la bahía de Tokio.</p>\n<p><img class=\"HsbbGb\" alt=\"Tokio - EcuRed\" id=\"dimg_jvIOa52TH4Gp9u8P8vnImQs_53\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGP2uhuMam1yHgtyFBcKqFBirZT9fYdJMs15Z4fAtdlA&amp;s=10\" data-csiid=\"jvIOa52TH4Gp9u8P8vnImQs_6\" data-atf=\"1\" width=\"307\" height=\"349\" /><img class=\"HsbbGb\" alt=\"Qué ver en Tokio en 2 días: lugares imprescindibles\" id=\"dimg_jvIOa52TH4Gp9u8P8vnImQs_427\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7VplzwKzYZof_6WpKVT8MZN6tlrFZcd1ebs3C1qED_w&amp;s=10\" data-csiid=\"jvIOa52TH4Gp9u8P8vnImQs_69\" data-atf=\"4\" width=\"363\" height=\"242\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx4wbm7s-3g1xecmt5</odePageId>
+      <odeBlockId>block-mx4wgu96-st4sq2lc1</odeBlockId>
+      <blockName>Tamaño</blockName>
+      <iconName>asset://650dc849-cc80-0f95-f8a0-be431dc33490.png</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx4wbm7s-3g1xecmt5</odePageId>
+          <odeBlockId>block-mx4wgu96-st4sq2lc1</odeBlockId>
+          <odeIdeviceId>idevice-1796141825320-tkv8pv6av</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tokio tiene una superficie aproximada de 2.194 km² en su área administrativa. Su área metropolitana es mucho más extensa y reúne a unos 37 millones de habitantes, por lo que es una de las mayores aglomeraciones urbanas del planeta. La siguiente imagen muestra la comparación de Tokio con la península ibérica.</p>
+<p><img class="HsbbGb" alt="Así se ve la península ibérica comparada con el Área del Gran Tokio 🙂 unos 42 millones de personas viven en esa área" id="dimg_NvMOa-nANonm7_UP2o6J4QQ_41" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdGHr-xyYVvfcr46_lbIyqEt1I8t6h24E_7CgpZvEkug&amp;s=10" data-csiid="NvMOa-nANonm7_UP2o6J4QQ_11" data-atf="1" width="378" height="377" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796141825320-tkv8pv6av","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tokio tiene una superficie aproximada de 2.194 km² en su área administrativa. Su área metropolitana es mucho más extensa y reúne a unos 37 millones de habitantes, por lo que es una de las mayores aglomeraciones urbanas del planeta. La siguiente imagen muestra la comparación de Tokio con la península ibérica.</p>\n<p><img class=\"HsbbGb\" alt=\"Así se ve la península ibérica comparada con el Área del Gran Tokio 🙂 unos 42 millones de personas viven en esa área\" id=\"dimg_NvMOa-nANonm7_UP2o6J4QQ_41\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdGHr-xyYVvfcr46_lbIyqEt1I8t6h24E_7CgpZvEkug&amp;s=10\" data-csiid=\"NvMOa-nANonm7_UP2o6J4QQ_11\" data-atf=\"1\" width=\"378\" height=\"377\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxabfg8s-sg03ckspi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Lugares, paisajes y sakura.</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Lugares, paisajes y sakura.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Lugares, paisajes y sakura.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Lugares, paisajes y sakura.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxabfg8s-sg03ckspi</odePageId>
+      <odeBlockId>block-mxabfhxa-ikrr87bbq</odeBlockId>
+      <blockName>Templos</blockName>
+      <iconName>mi-temple_buddhist</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxabfg8s-sg03ckspi</odePageId>
+          <odeBlockId>block-mxabfhxa-ikrr87bbq</odeBlockId>
+          <odeIdeviceId>idevice-1796469287805-cthhxg9f8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tokio cuenta con numerosos templos budistas y santuarios sintoístas que forman parte de su historia y cultura. Uno de los más famosos es el templo Sensō-ji, situado en el barrio de Asakusa. Es uno de los templos más antiguos de Tokio y destaca por su gran puerta de entrada, llamada Kaminarimon, y sus enormes farolillos rojos. Es un lugar muy visitado tanto por turistas como por habitantes de la ciudad, que acuden para conocerlo y participar en sus tradiciones.</p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLeYPDOWPBVZcPJ3vjBDgAkKkRzJiKEw1Bo4M8Cin-rg&amp;s=10" width="308" height="205" /> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTCJbnH6OC7XlUb-u1w-U5a3AolRHzifs9gIPvbFCt1g&amp;s=10" width="293" height="195" /> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsNxnGIbyX7OSPdvMnXQTIs9HHc8xbvL7gYS6A-ypHhA&amp;s=10" width="308" height="205" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796469287805-cthhxg9f8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tokio cuenta con numerosos templos budistas y santuarios sintoístas que forman parte de su historia y cultura. Uno de los más famosos es el templo Sensō-ji, situado en el barrio de Asakusa. Es uno de los templos más antiguos de Tokio y destaca por su gran puerta de entrada, llamada Kaminarimon, y sus enormes farolillos rojos. Es un lugar muy visitado tanto por turistas como por habitantes de la ciudad, que acuden para conocerlo y participar en sus tradiciones.</p>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLeYPDOWPBVZcPJ3vjBDgAkKkRzJiKEw1Bo4M8Cin-rg&amp;s=10\" width=\"308\" height=\"205\" /> <img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTCJbnH6OC7XlUb-u1w-U5a3AolRHzifs9gIPvbFCt1g&amp;s=10\" width=\"293\" height=\"195\" /> <img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsNxnGIbyX7OSPdvMnXQTIs9HHc8xbvL7gYS6A-ypHhA&amp;s=10\" width=\"308\" height=\"205\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxabfg8s-sg03ckspi</odePageId>
+      <odeBlockId>block-mxabkwny-iyfu0ur4s</odeBlockId>
+      <blockName>Parques naturales</blockName>
+      <iconName>mi-park</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxabfg8s-sg03ckspi</odePageId>
+          <odeBlockId>block-mxabkwny-iyfu0ur4s</odeBlockId>
+          <odeIdeviceId>idevice-1796469540189-z4iqkkbwy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tokio tiene numerosos parques y jardines donde puedes escapar del ruido de la ciudad y disfrutar de la naturaleza. Son lugares perfectos para pasear, descansar y conocer los paisajes japoneses.</p>
+<p>Algunos de los más conocidos son:</p>
+<p>Jardín Shinjuku Gyoen: destaca por sus jardines japoneses, estanques y árboles.<br />Parque Yoyogi: un espacio verde muy popular para pasear y hacer deporte.<br />Jardines Hamarikyu: conocidos por sus paisajes tradicionales y sus estanques.</p>
+<p><img class="HsbbGb" alt="Jardín nacional Shinjuku Gyoen, paz y relax en el Tokio más concurrido" id="dimg_ZfQTa6yYK7L87_UPorWTyAg_45" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9at4MOZ9-cBmYmtTdgI8nqBVd5IXQVErLnepQlc8z7A&amp;s=10" data-csiid="ZfQTa6yYK7L87_UPorWTyAg_12" data-atf="1" width="272" height="181" /> <img class="HsbbGb" alt="Parque Yoyogi - El parque más animado de Tokio" id="dimg_jfQTa8jbPN-q9u8P4eGXYA_45" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcxMFeOAxbFbmTOBcQqumOvd_f5Hj9sU7MyiaHtppJmg&amp;s=10" data-csiid="jfQTa8jbPN-q9u8P4eGXYA_12" data-atf="1" width="330" height="183" /> <img class="HsbbGb" alt="Jardines de Hama-rikyū, Tokio - Reservar tickets y tours - 2026 (reseñas verificadas)" id="dimg_qvQTa_OPLdmI9u8P7t2jsAI_46" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSolEDNV9U3gUliKtDGShAbvjHeCVb20jLXijR8d3JvQw&amp;s=10" data-csiid="qvQTa_OPLdmI9u8P7t2jsAI_26" data-atf="1" width="287" height="190" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796469540189-z4iqkkbwy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tokio tiene numerosos parques y jardines donde puedes escapar del ruido de la ciudad y disfrutar de la naturaleza. Son lugares perfectos para pasear, descansar y conocer los paisajes japoneses.</p>\n<p>Algunos de los más conocidos son:</p>\n<p>Jardín Shinjuku Gyoen: destaca por sus jardines japoneses, estanques y árboles.<br />Parque Yoyogi: un espacio verde muy popular para pasear y hacer deporte.<br />Jardines Hamarikyu: conocidos por sus paisajes tradicionales y sus estanques.</p>\n<p><img class=\"HsbbGb\" alt=\"Jardín nacional Shinjuku Gyoen, paz y relax en el Tokio más concurrido\" id=\"dimg_ZfQTa6yYK7L87_UPorWTyAg_45\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9at4MOZ9-cBmYmtTdgI8nqBVd5IXQVErLnepQlc8z7A&amp;s=10\" data-csiid=\"ZfQTa6yYK7L87_UPorWTyAg_12\" data-atf=\"1\" width=\"272\" height=\"181\" /> <img class=\"HsbbGb\" alt=\"Parque Yoyogi - El parque más animado de Tokio\" id=\"dimg_jfQTa8jbPN-q9u8P4eGXYA_45\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcxMFeOAxbFbmTOBcQqumOvd_f5Hj9sU7MyiaHtppJmg&amp;s=10\" data-csiid=\"jfQTa8jbPN-q9u8P4eGXYA_12\" data-atf=\"1\" width=\"330\" height=\"183\" /> <img class=\"HsbbGb\" alt=\"Jardines de Hama-rikyū, Tokio - Reservar tickets y tours - 2026 (reseñas verificadas)\" id=\"dimg_qvQTa_OPLdmI9u8P7t2jsAI_46\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSolEDNV9U3gUliKtDGShAbvjHeCVb20jLXijR8d3JvQw&amp;s=10\" data-csiid=\"qvQTa_OPLdmI9u8P7t2jsAI_26\" data-atf=\"1\" width=\"287\" height=\"190\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxabfg8s-sg03ckspi</odePageId>
+      <odeBlockId>block-mxabuuxb-i4alc12v5</odeBlockId>
+      <blockName>Sakura</blockName>
+      <iconName>asset://9bb0f74d-f58e-d6f2-c6d6-9c2fd6dc7d49.png</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxabfg8s-sg03ckspi</odePageId>
+          <odeBlockId>block-mxabuuxb-i4alc12v5</odeBlockId>
+          <odeIdeviceId>idevice-1796470004494-p2jrqt21g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El sakura es la floración de los cerezos japoneses, uno de los espectáculos más bonitos de la primavera. En Tokio hay lugares donde se pueden contemplar miles de flores rosas y blancas. Este evento es tan exclusivo debido a que solo ocurre en primavera por un corto plazo.</p>
+<p>Algunos de los lugares más especiales son:</p>
+<p>Río Meguro: famoso por los cerezos que crecen a ambos lados del río y forman un precioso túnel de flores.<br />Parque Chidorigafuchi: sus cerezos rodean un foso junto al Palacio Imperial.<br />Parque Sumida: permite contemplar los cerezos con vistas al río Sumida y a la Tokyo Skytree.<br />Parque Ueno: durante la primavera se llena de cerezos y recibe a muchísimas personas que celebran el hanami (tradición de contemplar las flores).<br /></p>
+<p><img src="https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/3d4ea3bbd1f153ecd5cad278a40062db69f29a38b416848998db855290b78973.png" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" alt="Río Meguro, Tokio - Reservar tickets y tours - 2026 (reseñas verificadas)" jsname="kn3ccd" width="414" height="275" /> <img class="HsbbGb" alt="Parque Chidorigafuchi en Chiyoda | Expedia" id="dimg_8PUTa4P-BeG5hbIP74KncQ_35" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmE2yn87MoKtBNqLGOkvDF-z6mAGhPuA1XKkgCp2dxaQ&amp;s=10" data-csiid="8PUTa4P-BeG5hbIP74KncQ_6" data-atf="1" width="416" height="278" /></p>
+<p> <img class="HsbbGb" alt="Parque Sumida / Portal Oficial de Turismo de Tokyo GO TOKYO" id="dimg_JvYTa6P9CuGohbIPxLfliQE_53" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRorQR7UlALCvo-og_1-oTPx7zapuZeiX_YrF99XmMNbw&amp;s=10" data-csiid="JvYTa6P9CuGohbIPxLfliQE_6" data-atf="1" width="513" height="225" /> <img src="https://media.istockphoto.com/id/1996449432/es/foto/cerezos-en-flor-por-la-noche-en-el-parque-ueno.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=da9aJ7BCFVNGSdBO4boIdKGDk8K4HzZbaW9efmaVols=" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" alt="4.200+ fotos de stock libres de derechos de Parque Ueno - iStock" jsname="kn3ccd" width="356" height="237" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796470004494-p2jrqt21g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El sakura es la floración de los cerezos japoneses, uno de los espectáculos más bonitos de la primavera. En Tokio hay lugares donde se pueden contemplar miles de flores rosas y blancas. Este evento es tan exclusivo debido a que solo ocurre en primavera por un corto plazo.</p>\n<p>Algunos de los lugares más especiales son:</p>\n<p>Río Meguro: famoso por los cerezos que crecen a ambos lados del río y forman un precioso túnel de flores.<br />Parque Chidorigafuchi: sus cerezos rodean un foso junto al Palacio Imperial.<br />Parque Sumida: permite contemplar los cerezos con vistas al río Sumida y a la Tokyo Skytree.<br />Parque Ueno: durante la primavera se llena de cerezos y recibe a muchísimas personas que celebran el hanami (tradición de contemplar las flores).<br /></p>\n<p><img src=\"https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=400%2Cheight=265%2Cdpr=2/tour_img/3d4ea3bbd1f153ecd5cad278a40062db69f29a38b416848998db855290b78973.png\" jsaction=\"\" class=\"sFlh5c Jm0Uqe FyHeAf uT7N3d\" alt=\"Río Meguro, Tokio - Reservar tickets y tours - 2026 (reseñas verificadas)\" jsname=\"kn3ccd\" width=\"414\" height=\"275\" /> <img class=\"HsbbGb\" alt=\"Parque Chidorigafuchi en Chiyoda | Expedia\" id=\"dimg_8PUTa4P-BeG5hbIP74KncQ_35\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmE2yn87MoKtBNqLGOkvDF-z6mAGhPuA1XKkgCp2dxaQ&amp;s=10\" data-csiid=\"8PUTa4P-BeG5hbIP74KncQ_6\" data-atf=\"1\" width=\"416\" height=\"278\" /></p>\n<p> <img class=\"HsbbGb\" alt=\"Parque Sumida / Portal Oficial de Turismo de Tokyo GO TOKYO\" id=\"dimg_JvYTa6P9CuGohbIPxLfliQE_53\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRorQR7UlALCvo-og_1-oTPx7zapuZeiX_YrF99XmMNbw&amp;s=10\" data-csiid=\"JvYTa6P9CuGohbIPxLfliQE_6\" data-atf=\"1\" width=\"513\" height=\"225\" /> <img src=\"https://media.istockphoto.com/id/1996449432/es/foto/cerezos-en-flor-por-la-noche-en-el-parque-ueno.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=da9aJ7BCFVNGSdBO4boIdKGDk8K4HzZbaW9efmaVols=\" jsaction=\"\" class=\"sFlh5c Jm0Uqe FyHeAf uT7N3d\" alt=\"4.200+ fotos de stock libres de derechos de Parque Ueno - iStock\" jsname=\"kn3ccd\" width=\"356\" height=\"237\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxa95bt2-az47zgjf9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Cultura y tradiciones</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Cultura y tradiciones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Cultura y tradiciones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxa95bt2-az47zgjf9</odePageId>
+      <odeBlockId>block-mxa9e9mo-eqx9cw3gz</odeBlockId>
+      <blockName>Vestimenta tradicional</blockName>
+      <iconName>asset://d330e903-d01d-65aa-7e16-a74f1a47f75e.jpg</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxa95bt2-az47zgjf9</odePageId>
+          <odeBlockId>block-mxa9e9mo-eqx9cw3gz</odeBlockId>
+          <odeIdeviceId>idevice-1796465871166-nd31z57fl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El kimono es la vestimenta tradicional más conocida de Japón. Es una prenda larga, con mangas anchas y que se ajusta a la cintura mediante una especie de cinturón llamado obi. Existen diferentes tipos de kimonos, con distintos colores y diseños dependiendo de la ocasión. Se suelen utilizar en bodas, festivales, ceremonias y otras celebraciones especiales. Aunque actualmente la mayoría de las personas visten ropa moderna, el kimono sigue siendo un símbolo muy importante de la cultura japonesa.</p>
+<p><img class="HsbbGb" alt="Kimono para hombre/Yukata/Kimono/Kimono japonés/Kimono tradicional/Kimono largo - Etsy España" id="dimg__-QTa-LYBOCthbIP5cekwQY_43" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv25UFRQFRhnjWCsQHk7ZiJ-BT6WoQxHBBFhc0_jyYWg&amp;s=10" data-csiid="_-QTa-LYBOCthbIP5cekwQY_18" data-atf="1" width="377" height="377" />  <img class="HsbbGb" alt="Kimono - Wikipedia, la enciclopedia libre" id="dimg__-QTa-LYBOCthbIP5cekwQY_85" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkTeoxm_WingY_oTWxnVnpMgGzE-ZfcIQL76lVqpl-vw&amp;s=10" data-csiid="_-QTa-LYBOCthbIP5cekwQY_20" data-atf="1" width="199" height="372" /> <img class="HsbbGb" alt="Kimono - Wikipedia, la enciclopedia libre" id="dimg__-QTa-LYBOCthbIP5cekwQY_59" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1ixOoAQTeSmGxuvVSToju_VmkYTstqpGLAHdy5uIvZQ&amp;s=10" data-csiid="_-QTa-LYBOCthbIP5cekwQY_24" data-atf="5" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796465871166-nd31z57fl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El kimono es la vestimenta tradicional más conocida de Japón. Es una prenda larga, con mangas anchas y que se ajusta a la cintura mediante una especie de cinturón llamado obi. Existen diferentes tipos de kimonos, con distintos colores y diseños dependiendo de la ocasión. Se suelen utilizar en bodas, festivales, ceremonias y otras celebraciones especiales. Aunque actualmente la mayoría de las personas visten ropa moderna, el kimono sigue siendo un símbolo muy importante de la cultura japonesa.</p>\n<p><img class=\"HsbbGb\" alt=\"Kimono para hombre/Yukata/Kimono/Kimono japonés/Kimono tradicional/Kimono largo - Etsy España\" id=\"dimg__-QTa-LYBOCthbIP5cekwQY_43\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv25UFRQFRhnjWCsQHk7ZiJ-BT6WoQxHBBFhc0_jyYWg&amp;s=10\" data-csiid=\"_-QTa-LYBOCthbIP5cekwQY_18\" data-atf=\"1\" width=\"377\" height=\"377\" />  <img class=\"HsbbGb\" alt=\"Kimono - Wikipedia, la enciclopedia libre\" id=\"dimg__-QTa-LYBOCthbIP5cekwQY_85\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkTeoxm_WingY_oTWxnVnpMgGzE-ZfcIQL76lVqpl-vw&amp;s=10\" data-csiid=\"_-QTa-LYBOCthbIP5cekwQY_20\" data-atf=\"1\" width=\"199\" height=\"372\" /> <img class=\"HsbbGb\" alt=\"Kimono - Wikipedia, la enciclopedia libre\" id=\"dimg__-QTa-LYBOCthbIP5cekwQY_59\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1ixOoAQTeSmGxuvVSToju_VmkYTstqpGLAHdy5uIvZQ&amp;s=10\" data-csiid=\"_-QTa-LYBOCthbIP5cekwQY_24\" data-atf=\"5\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxa95bt2-az47zgjf9</odePageId>
+      <odeBlockId>block-mxa9m1hd-qqn8w0e6a</odeBlockId>
+      <blockName>Festivales</blockName>
+      <iconName>asset://6093a950-54bb-f9b2-f075-1874886d3118.jpg</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxa95bt2-az47zgjf9</odePageId>
+          <odeBlockId>block-mxa9m1hd-qqn8w0e6a</odeBlockId>
+          <odeIdeviceId>idevice-1796466233856-neszzivcq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En Tokio se celebran muchos festivales tradicionales llamados matsuri. En ellos hay música, bailes, desfiles, farolillos y puestos de comida típica japonesa.</p>
+<p><img class="HsbbGb" alt="Matsuri Barcelona 2026 | Consulado General del Japón en Barcelona" id="dimg_X-YTa7j4EJSVhbIPxcPSoQM_77" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQILj6egJMkJCaedd6h-7ToIZS6ydsUvE9bIahd0G_ghg&amp;s=10" data-csiid="X-YTa7j4EJSVhbIPxcPSoQM_24" data-atf="5" width="202" height="244" /> <img class="HsbbGb" alt="2026 Matsuri: Los mejores festivales en Tokio y Japón / Portal Oficial de Turismo de Tokyo GO TOKYO" id="dimg_X-YTa7j4EJSVhbIPxcPSoQM_36" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn6Bi_91MR52uzWu3al7boOJnOJ-OIRMbdlPcmVCLYFQ&amp;s=10" data-csiid="X-YTa7j4EJSVhbIPxcPSoQM_12" data-atf="1" width="235" height="235" /> <img src="https://bokksu.com/cdn/shop/articles/snb-japanese-summer-festivals-hero_4af1bf46-5c3d-4fb5-a6c7-dc2d843b1bae.png?v=1785377526" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" alt="Japanese Summer Festivals: The Matsuri You Need to Know – Bokksu Snack Box" jsname="kn3ccd" width="423" height="236" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796466233856-neszzivcq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En Tokio se celebran muchos festivales tradicionales llamados matsuri. En ellos hay música, bailes, desfiles, farolillos y puestos de comida típica japonesa.</p>\n<p><img class=\"HsbbGb\" alt=\"Matsuri Barcelona 2026 | Consulado General del Japón en Barcelona\" id=\"dimg_X-YTa7j4EJSVhbIPxcPSoQM_77\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQILj6egJMkJCaedd6h-7ToIZS6ydsUvE9bIahd0G_ghg&amp;s=10\" data-csiid=\"X-YTa7j4EJSVhbIPxcPSoQM_24\" data-atf=\"5\" width=\"202\" height=\"244\" /> <img class=\"HsbbGb\" alt=\"2026 Matsuri: Los mejores festivales en Tokio y Japón / Portal Oficial de Turismo de Tokyo GO TOKYO\" id=\"dimg_X-YTa7j4EJSVhbIPxcPSoQM_36\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn6Bi_91MR52uzWu3al7boOJnOJ-OIRMbdlPcmVCLYFQ&amp;s=10\" data-csiid=\"X-YTa7j4EJSVhbIPxcPSoQM_12\" data-atf=\"1\" width=\"235\" height=\"235\" /> <img src=\"https://bokksu.com/cdn/shop/articles/snb-japanese-summer-festivals-hero_4af1bf46-5c3d-4fb5-a6c7-dc2d843b1bae.png?v=1785377526\" jsaction=\"\" class=\"sFlh5c Jm0Uqe FyHeAf uT7N3d\" alt=\"Japanese Summer Festivals: The Matsuri You Need to Know – Bokksu Snack Box\" jsname=\"kn3ccd\" width=\"423\" height=\"236\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxa95bt2-az47zgjf9</odePageId>
+      <odeBlockId>block-mxaaqhvp-wmghdkj4z</odeBlockId>
+      <blockName>Costumbres japonesas</blockName>
+      <iconName>asset://a7474927-44b5-0d1e-44fc-58c9a2203229.jpg</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxa95bt2-az47zgjf9</odePageId>
+          <odeBlockId>block-mxaaqhvp-wmghdkj4z</odeBlockId>
+          <odeIdeviceId>idevice-1796468121347-mij0orhpk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estas son las costumbres japonesas mas relevantes:</p>
+<p>-Saludar haciendo una pequeña reverencia.<br />-Quitarse los zapatos en algunas casas y lugares tradicionales.<br />-Respetar a los demás y mantener el orden.<br />-Hablar en voz baja en el transporte público.</p>
+<p><img class="HsbbGb" alt="45.800+ fotos de stock libres de derechos de Saludo Japones - iStock" id="dimg_3-0Ta472B_qPi-gP49u0mQM_57" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzhF5yLSLsZ0zbdYfDUFjSNicJBu5nELHLmVG2mXw2LQ&amp;s=10" data-csiid="3-0Ta472B_qPi-gP49u0mQM_14" data-atf="1" width="292" height="227" /> <img class="HsbbGb" alt="La costumbre de quitarse los zapatos en Japón - Japonismo" id="dimg_C-4Ta8OUOfOgi-gPxdWTwQY_105" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ08U9wh0uID-vUiKx4HPFc_2GvG3rde3rKys1X8sfLMg&amp;s=10" data-csiid="C-4Ta8OUOfOgi-gPxdWTwQY_30" data-atf="5" width="338" height="225" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796468121347-mij0orhpk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estas son las costumbres japonesas mas relevantes:</p>\n<p>-Saludar haciendo una pequeña reverencia.<br />-Quitarse los zapatos en algunas casas y lugares tradicionales.<br />-Respetar a los demás y mantener el orden.<br />-Hablar en voz baja en el transporte público.</p>\n<p><img class=\"HsbbGb\" alt=\"45.800+ fotos de stock libres de derechos de Saludo Japones - iStock\" id=\"dimg_3-0Ta472B_qPi-gP49u0mQM_57\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzhF5yLSLsZ0zbdYfDUFjSNicJBu5nELHLmVG2mXw2LQ&amp;s=10\" data-csiid=\"3-0Ta472B_qPi-gP49u0mQM_14\" data-atf=\"1\" width=\"292\" height=\"227\" /> <img class=\"HsbbGb\" alt=\"La costumbre de quitarse los zapatos en Japón - Japonismo\" id=\"dimg_C-4Ta8OUOfOgi-gPxdWTwQY_105\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ08U9wh0uID-vUiKx4HPFc_2GvG3rde3rKys1X8sfLMg&amp;s=10\" data-csiid=\"C-4Ta8OUOfOgi-gPxdWTwQY_30\" data-atf=\"5\" width=\"338\" height=\"225\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxa6lnkr-qi2gvs7ss</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Gastronomía de Tokio</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Gastronomía de Tokio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Gastronomía de Tokio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxa6lnkr-qi2gvs7ss</odePageId>
+      <odeBlockId>block-mxa6lp01-bsv95scp8</odeBlockId>
+      <blockName>Sushi</blockName>
+      <iconName>asset://0aa0e46f-5d78-d325-3c43-9b2a3c1359d2.jpg</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxa6lnkr-qi2gvs7ss</odePageId>
+          <odeBlockId>block-mxa6lp01-bsv95scp8</odeBlockId>
+          <odeIdeviceId>idevice-1796461178831-j8724r3xm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El sushi es toda comida que tenga arroz acompañado de pescado, marisco, fruta, verdura y otros ingredientes. Mayoritariamente el pescado es crudo.</p>
+<p><img class="HsbbGb" alt="Qué es el sushi? y tipos de sushi - SushiTake" id="dimg_jdMTa55ZvvPszw_Hp_-gAw_53" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxB4lxzxLxoAJnZgTHoNZup7AS7bE18J8FRqSaitGiuA&amp;s=10" data-csiid="jdMTa55ZvvPszw_Hp_-gAw_32" data-atf="1" width="305" height="179" /> <img class="HsbbGb" alt="Cómo hacer sushi en casa: todos los trucos y consejos para elaborarlo como un auténtico sushiman" id="dimg_jdMTa55ZvvPszw_Hp_-gAw_39" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMPN7ZnGiqUDwLCMcIRLYWGBHtppve5IFOUYfSMoI_vw&amp;s=10" data-csiid="jdMTa55ZvvPszw_Hp_-gAw_24" data-atf="5" width="184" height="184" /> <img class="HsbbGb" alt="Es tan saludable el sushi como pensamos? | Bienestar" id="dimg_jdMTa55ZvvPszw_Hp_-gAw_85" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1oE7NXvZJGuMTMYX_Yd0wH65hTfEpA4gwRWe-56OCsQ&amp;s=10" data-csiid="jdMTa55ZvvPszw_Hp_-gAw_44" data-atf="4" width="291" height="194" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796461178831-j8724r3xm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El sushi es toda comida que tenga arroz acompañado de pescado, marisco, fruta, verdura y otros ingredientes. Mayoritariamente el pescado es crudo.</p>\n<p><img class=\"HsbbGb\" alt=\"Qué es el sushi? y tipos de sushi - SushiTake\" id=\"dimg_jdMTa55ZvvPszw_Hp_-gAw_53\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxB4lxzxLxoAJnZgTHoNZup7AS7bE18J8FRqSaitGiuA&amp;s=10\" data-csiid=\"jdMTa55ZvvPszw_Hp_-gAw_32\" data-atf=\"1\" width=\"305\" height=\"179\" /> <img class=\"HsbbGb\" alt=\"Cómo hacer sushi en casa: todos los trucos y consejos para elaborarlo como un auténtico sushiman\" id=\"dimg_jdMTa55ZvvPszw_Hp_-gAw_39\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMPN7ZnGiqUDwLCMcIRLYWGBHtppve5IFOUYfSMoI_vw&amp;s=10\" data-csiid=\"jdMTa55ZvvPszw_Hp_-gAw_24\" data-atf=\"5\" width=\"184\" height=\"184\" /> <img class=\"HsbbGb\" alt=\"Es tan saludable el sushi como pensamos? | Bienestar\" id=\"dimg_jdMTa55ZvvPszw_Hp_-gAw_85\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1oE7NXvZJGuMTMYX_Yd0wH65hTfEpA4gwRWe-56OCsQ&amp;s=10\" data-csiid=\"jdMTa55ZvvPszw_Hp_-gAw_44\" data-atf=\"4\" width=\"291\" height=\"194\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxa6lnkr-qi2gvs7ss</odePageId>
+      <odeBlockId>block-mxa6vmby-rmzi2mk0p</odeBlockId>
+      <blockName>Ramen</blockName>
+      <iconName>asset://a23204dc-65f8-c536-4d19-98e7fefa19d4.jpg</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxa6lnkr-qi2gvs7ss</odePageId>
+          <odeBlockId>block-mxa6vmby-rmzi2mk0p</odeBlockId>
+          <odeIdeviceId>idevice-1796461641931-fzij6uila</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El ramen es una sopa de fideos japoneses, con carde de cerdo, pato o marisco, verdura, huevo y narutomaki. La tercera imagen muestra lo que es el narutomaki.</p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQukYYtb1HJw3uKU1osIpc4VTjs0wU9E09KP1taN-jCptpS0PLmkYn2uKpxTRi1khJFyzFSkjWrl7xQlOGm5mCs6DEfMZDj1WHI41vB7w&amp;s=10" class="sFlh5c Jm0Uqe FyHeAf" alt="Ramen de miso japonés | versión fácil y rápida 🍜 - Recetas ..." jsname="JuXqh" width="212" height="212" /> <img src="https://www.aceitesdeolivadeespana.com/wp-content/uploads/2021/01/receta-ramen-casero.jpg" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" alt="Ramen casero. Receta fácil – Aceites de Oliva de España" jsname="kn3ccd" width="329" height="219" /> <img src="https://www.honestfoodtalks.com/wp-content/uploads/2021/12/Narutomaki.jpg" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" alt="Narutomaki: The Unmissable Ramen Topping | Honest Food Talks" jsname="kn3ccd" width="233" height="233" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796461641931-fzij6uila","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El ramen es una sopa de fideos japoneses, con carde de cerdo, pato o marisco, verdura, huevo y narutomaki. La tercera imagen muestra lo que es el narutomaki.</p>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQukYYtb1HJw3uKU1osIpc4VTjs0wU9E09KP1taN-jCptpS0PLmkYn2uKpxTRi1khJFyzFSkjWrl7xQlOGm5mCs6DEfMZDj1WHI41vB7w&amp;s=10\" class=\"sFlh5c Jm0Uqe FyHeAf\" alt=\"Ramen de miso japonés | versión fácil y rápida 🍜 - Recetas ...\" jsname=\"JuXqh\" width=\"212\" height=\"212\" /> <img src=\"https://www.aceitesdeolivadeespana.com/wp-content/uploads/2021/01/receta-ramen-casero.jpg\" jsaction=\"\" class=\"sFlh5c Jm0Uqe FyHeAf uT7N3d\" alt=\"Ramen casero. Receta fácil – Aceites de Oliva de España\" jsname=\"kn3ccd\" width=\"329\" height=\"219\" /> <img src=\"https://www.honestfoodtalks.com/wp-content/uploads/2021/12/Narutomaki.jpg\" jsaction=\"\" class=\"sFlh5c Jm0Uqe FyHeAf uT7N3d\" alt=\"Narutomaki: The Unmissable Ramen Topping | Honest Food Talks\" jsname=\"kn3ccd\" width=\"233\" height=\"233\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxa6lnkr-qi2gvs7ss</odePageId>
+      <odeBlockId>block-mxa75huk-4alf5o5qy</odeBlockId>
+      <blockName>Takoyaki</blockName>
+      <iconName>asset://5c7df88b-c0c6-e4d1-c688-cc33a6a3084b.jpg</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxa6lnkr-qi2gvs7ss</odePageId>
+          <odeBlockId>block-mxa75huk-4alf5o5qy</odeBlockId>
+          <odeIdeviceId>idevice-1796462102682-cxf08albp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El takoyaki son pequeñas bolas de masa rellenas de pulpo.</p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0LhN7HC--WF8ziEvqqwk-r7f0sd9zxlJ1euEVQ5FTcpWedjcdgDZERWY&amp;s=10" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" alt="Comprar Takoyaki Bolas de Pulpo Japonesas Online | Freshcado" jsname="kn3ccd" width="207" height="207" /> <img src="https://en.bentoandco.com/cdn/shop/articles/IMG_5014.jpg?v=1742880639" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" alt="Cómo hacer takoyaki (bolas de pulpo japonesas) – Bento&amp;co" jsname="kn3ccd" width="261" height="196" /> <img class="HsbbGb" alt="Takoyaki: origen, ingredientes y alérgenos" id="dimg_T9wTa-OIA9eV3boPoNjX6AQ_51" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0SlOr-X2HajX9MZJLMznDmkTMzaFymWv4JfEIjcoXVQ&amp;s=10" data-csiid="T9wTa-OIA9eV3boPoNjX6AQ_56" data-atf="4" data-ilt="1796463753890" width="255" height="192" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796462102682-cxf08albp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El takoyaki son pequeñas bolas de masa rellenas de pulpo.</p>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0LhN7HC--WF8ziEvqqwk-r7f0sd9zxlJ1euEVQ5FTcpWedjcdgDZERWY&amp;s=10\" jsaction=\"\" class=\"sFlh5c Jm0Uqe FyHeAf uT7N3d\" alt=\"Comprar Takoyaki Bolas de Pulpo Japonesas Online | Freshcado\" jsname=\"kn3ccd\" width=\"207\" height=\"207\" /> <img src=\"https://en.bentoandco.com/cdn/shop/articles/IMG_5014.jpg?v=1742880639\" jsaction=\"\" class=\"sFlh5c Jm0Uqe FyHeAf uT7N3d\" alt=\"Cómo hacer takoyaki (bolas de pulpo japonesas) – Bento&amp;co\" jsname=\"kn3ccd\" width=\"261\" height=\"196\" /> <img class=\"HsbbGb\" alt=\"Takoyaki: origen, ingredientes y alérgenos\" id=\"dimg_T9wTa-OIA9eV3boPoNjX6AQ_51\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0SlOr-X2HajX9MZJLMznDmkTMzaFymWv4JfEIjcoXVQ&amp;s=10\" data-csiid=\"T9wTa-OIA9eV3boPoNjX6AQ_56\" data-atf=\"4\" data-ilt=\"1796463753890\" width=\"255\" height=\"192\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxa6lnkr-qi2gvs7ss</odePageId>
+      <odeBlockId>block-mxa8ra5j-ix2vumsai</odeBlockId>
+      <blockName>Mochi</blockName>
+      <iconName>asset://f970944e-514c-f2f8-554e-5820811c2b2b.jpg</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxa6lnkr-qi2gvs7ss</odePageId>
+          <odeBlockId>block-mxa8ra5j-ix2vumsai</odeBlockId>
+          <odeIdeviceId>idevice-1796464798757-5bwfpfcha</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Los mochis tradicionales son pasteles japoneses de arroz glutinoso cocido y machacado, cuya variedad rellena se conoce específicamente como daifuku y guarda en su interior pastas dulces leguminosas, frutas frescas o cremas tradicionales.</p>
+<p><img class="HsbbGb" alt="MOCHI | Ese gran desconocido de la pasteleria japonesa tradicional – The Japanese Tea Hub Concept Shop" id="dimg_rOETa57VLLLPhbIP8K6CCA_89" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReAqQ7WzQ3PXffYehQCTFA9L_SbqnmzuR-OeLxqTeINw&amp;s" data-csiid="rOETa57VLLLPhbIP8K6CCA_32" data-atf="1" /> <img class="HsbbGb" alt="Mochi, el postre líder que a todo el mundo le gusta - Telemaki" id="dimg_rOETa57VLLLPhbIP8K6CCA_49" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmxGbHfRlmTgy7brGsjbxZksGosUfmXxGuB70jSf31pQ&amp;s=10" data-csiid="rOETa57VLLLPhbIP8K6CCA_38" data-atf="5" width="172" height="172" /> <img class="HsbbGb" alt="Mochi japonés: ¿qué es, qué sabor tiene y dónde comprarlo? – My American Shop" id="dimg_rOETa57VLLLPhbIP8K6CCA_145" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQea-TdmRh5Ni5K_HB1KmK1NUeLGOmPH6vVi2rqa90EsQ&amp;s=10" data-csiid="rOETa57VLLLPhbIP8K6CCA_61" data-atf="4" width="228" height="172" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796464798757-5bwfpfcha","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Los mochis tradicionales son pasteles japoneses de arroz glutinoso cocido y machacado, cuya variedad rellena se conoce específicamente como daifuku y guarda en su interior pastas dulces leguminosas, frutas frescas o cremas tradicionales.</p>\n<p><img class=\"HsbbGb\" alt=\"MOCHI | Ese gran desconocido de la pasteleria japonesa tradicional – The Japanese Tea Hub Concept Shop\" id=\"dimg_rOETa57VLLLPhbIP8K6CCA_89\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReAqQ7WzQ3PXffYehQCTFA9L_SbqnmzuR-OeLxqTeINw&amp;s\" data-csiid=\"rOETa57VLLLPhbIP8K6CCA_32\" data-atf=\"1\" /> <img class=\"HsbbGb\" alt=\"Mochi, el postre líder que a todo el mundo le gusta - Telemaki\" id=\"dimg_rOETa57VLLLPhbIP8K6CCA_49\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmxGbHfRlmTgy7brGsjbxZksGosUfmXxGuB70jSf31pQ&amp;s=10\" data-csiid=\"rOETa57VLLLPhbIP8K6CCA_38\" data-atf=\"5\" width=\"172\" height=\"172\" /> <img class=\"HsbbGb\" alt=\"Mochi japonés: ¿qué es, qué sabor tiene y dónde comprarlo? – My American Shop\" id=\"dimg_rOETa57VLLLPhbIP8K6CCA_145\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQea-TdmRh5Ni5K_HB1KmK1NUeLGOmPH6vVi2rqa90EsQ&amp;s=10\" data-csiid=\"rOETa57VLLLPhbIP8K6CCA_61\" data-atf=\"4\" width=\"228\" height=\"172\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxabbszy-bgdigfm4s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Por si visitas Tokio</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Por si visitas Tokio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Por si visitas Tokio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxabbszy-bgdigfm4s</odePageId>
+      <odeBlockId>block-mxabbvf9-40s3ht33l</odeBlockId>
+      <blockName>Como moverse por Tokio</blockName>
+      <iconName>mi-train</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxabbszy-bgdigfm4s</odePageId>
+          <odeBlockId>block-mxabbvf9-40s3ht33l</odeBlockId>
+          <odeIdeviceId>idevice-1796469118676-oqnnybtqp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tokio tiene una amplia red de trenes y metro que permite desplazarse fácilmente por la ciudad. Es importante consultar las rutas y llevar una tarjeta de transporte.</p>
+<p><img src="https://www.tokyometro.jp/es/subwaymap/img/img_01.png" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" alt="Tokyo Metro | Mapa del metro" jsname="kn3ccd" width="418" height="298" /> <img class="HsbbGb" alt="Metro de Tokio - Plano, horario y precio del metro de Tokio" id="dimg_m_ETa4WGLMep9u8Pv4_coQw_59" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS6cqT0MGc3jOvjjnMwa-SAPkkuz8DWrRODOJZ4XoDgQ&amp;s=10" data-csiid="m_ETa4WGLMep9u8Pv4_coQw_14" data-atf="1" width="437" height="243" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796469118676-oqnnybtqp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tokio tiene una amplia red de trenes y metro que permite desplazarse fácilmente por la ciudad. Es importante consultar las rutas y llevar una tarjeta de transporte.</p>\n<p><img src=\"https://www.tokyometro.jp/es/subwaymap/img/img_01.png\" jsaction=\"\" class=\"sFlh5c Jm0Uqe FyHeAf uT7N3d\" alt=\"Tokyo Metro | Mapa del metro\" jsname=\"kn3ccd\" width=\"418\" height=\"298\" /> <img class=\"HsbbGb\" alt=\"Metro de Tokio - Plano, horario y precio del metro de Tokio\" id=\"dimg_m_ETa4WGLMep9u8Pv4_coQw_59\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS6cqT0MGc3jOvjjnMwa-SAPkkuz8DWrRODOJZ4XoDgQ&amp;s=10\" data-csiid=\"m_ETa4WGLMep9u8Pv4_coQw_14\" data-atf=\"1\" width=\"437\" height=\"243\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxabbszy-bgdigfm4s</odePageId>
+      <odeBlockId>block-mxac68ao-5spzxl6ef</odeBlockId>
+      <blockName>Moneda y compras</blockName>
+      <iconName>mi-currency_yen</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxabbszy-bgdigfm4s</odePageId>
+          <odeBlockId>block-mxac68ao-5spzxl6ef</odeBlockId>
+          <odeIdeviceId>idevice-1796470535038-4n7l78u76</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La moneda de Japón es el yen. En Tokio encontrarás tiendas de todo tipo, desde pequeños comercios tradicionales hasta enormes centros comerciales.</p>
+<p><img class="HsbbGb" alt="Guía del yen: qué necesitas saber sobre la moneda japonesa" id="dimg_F_cTa8nJFpq_hbIPl-K66Qs_57" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8yMmesM831VnO0rrlG2H16djIsWqD_ir56mzq2c2ZOg&amp;s=10" data-csiid="F_cTa8nJFpq_hbIPl-K66Qs_12" data-atf="1" width="249" height="162" /> <img src="https://res.klook.com/image/upload/fl_lossy.progressive,w_1200,h_630,c_fill,q_85/DiverCity_Tokyo_Plaza_kmvzpd.webp" jsaction="" class="sFlh5c Jm0Uqe FyHeAf uT7N3d" alt="Centro comercial DiverCity Tokyo Plaza: todo lo que necesitas antes de  visitar" jsname="kn3ccd" width="326" height="171" /> <img class="HsbbGb" alt="Shimokitazawa, el barrio más bohemio de Tokio | El Viajero | EL PAÍS" id="dimg_dvcTa86xL9qxhbIP4I7m0QY_91" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz0JpjN1fV_tpqqeiAdyxqi-WTukiDV9KG-2WpczH_0Q&amp;s=10" data-csiid="dvcTa86xL9qxhbIP4I7m0QY_30" data-atf="5" width="256" height="170" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796470535038-4n7l78u76","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La moneda de Japón es el yen. En Tokio encontrarás tiendas de todo tipo, desde pequeños comercios tradicionales hasta enormes centros comerciales.</p>\n<p><img class=\"HsbbGb\" alt=\"Guía del yen: qué necesitas saber sobre la moneda japonesa\" id=\"dimg_F_cTa8nJFpq_hbIPl-K66Qs_57\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8yMmesM831VnO0rrlG2H16djIsWqD_ir56mzq2c2ZOg&amp;s=10\" data-csiid=\"F_cTa8nJFpq_hbIPl-K66Qs_12\" data-atf=\"1\" width=\"249\" height=\"162\" /> <img src=\"https://res.klook.com/image/upload/fl_lossy.progressive,w_1200,h_630,c_fill,q_85/DiverCity_Tokyo_Plaza_kmvzpd.webp\" jsaction=\"\" class=\"sFlh5c Jm0Uqe FyHeAf uT7N3d\" alt=\"Centro comercial DiverCity Tokyo Plaza: todo lo que necesitas antes de  visitar\" jsname=\"kn3ccd\" width=\"326\" height=\"171\" /> <img class=\"HsbbGb\" alt=\"Shimokitazawa, el barrio más bohemio de Tokio | El Viajero | EL PAÍS\" id=\"dimg_dvcTa86xL9qxhbIP4I7m0QY_91\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz0JpjN1fV_tpqqeiAdyxqi-WTukiDV9KG-2WpczH_0Q&amp;s=10\" data-csiid=\"dvcTa86xL9qxhbIP4I7m0QY_30\" data-atf=\"5\" width=\"256\" height=\"170\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxabbszy-bgdigfm4s</odePageId>
+      <odeBlockId>block-mxaccwn5-ka1auopdj</odeBlockId>
+      <blockName>Consejos para turistas</blockName>
+      <iconName>asset://51d6271f-58a6-c1ba-e7f5-8e188c42a947.jpg</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxabbszy-bgdigfm4s</odePageId>
+          <odeBlockId>block-mxaccwn5-ka1auopdj</odeBlockId>
+          <odeIdeviceId>idevice-1796470846528-z6knm1kyh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Lleva siempre el móvil con batería.<br />Aprende algunas palabras básicas en japonés.<br />Lleva calzado cómodo para caminar.<br />Consulta el tiempo antes de salir.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796470846528-z6knm1kyh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lleva siempre el móvil con batería.<br />Aprende algunas palabras básicas en japonés.<br />Lleva calzado cómodo para caminar.<br />Consulta el tiempo antes de salir.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
